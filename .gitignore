@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地环境
+.venv/
+venv/
+
+# 打包产物与模型
+dist/
+models/
+*.zip
+
+# 课设报告/汇报/备份（不属于代码）
+*.docx
+*.pptx
+_backup/
+_docbuild/
+_img_scenes/
+_ref_snake_img/
